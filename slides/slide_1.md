@@ -1,6 +1,16 @@
 # Comment j'ai cassé mon clavier en 2
 
-Une approche empirique 
+Une approche empirique
+
+Note:
+Ce talk est un retour d'expérience de mon voyage au pays des claviers et des layouts
+de clavier.
+Le but est de donner un aperçu de l'étendue des possibles en ce qui concerne les
+claviers, et invite à réfléchir aux besoins de chacuns, qui sont toujours différents,
+et donne certaines clés (gagnantes ou perdante) pour votre propre réflexion sur
+la question.
+Peut-être que ma propre réflexion pourra vous donner des pistes pour votre
+propre réflexion sur le sujet.
 
 
 
