@@ -8,4 +8,4 @@ let deck = new Reveal({
   plugins: [Markdown, Notes],
 });
 
-deck.initialize();
+deck.initialize({ center: false });

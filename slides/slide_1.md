@@ -1,17 +1,50 @@
-# Comment j'ai cassé mon clavier en 2
+# A keyboards story
 
-Une approche empirique
+Retour d'expérience
+
+<img src="/images/zsa-voyager.png" />
 
 Note:
-Ce talk est un retour d'expérience de mon voyage au pays des claviers et des layouts
-de clavier.
-Le but est de donner un aperçu de l'étendue des possibles en ce qui concerne les
-claviers, et invite à réfléchir aux besoins de chacuns, qui sont toujours différents,
-et donne certaines clés (gagnantes ou perdante) pour votre propre réflexion sur
-la question.
-Peut-être que ma propre réflexion pourra vous donner des pistes pour votre
-propre réflexion sur le sujet.
+- Voyage au pays des claviers et des layouts
+- Aperçu de l'étendue des possibles en ce qui concerne les claviers
+- invite à réfléchir aux besoins de chacuns, qui sont toujours différents,
+- clés (gagnantes ou perdante) pour votre propre réflexion
 
+
+
+## Au commencement
+
+<img src="/images/julien-lepers.jpg" width="600" />
+
+Note:
+- Premier PC
+- Questions pour un champion
+
+
+<img src="/images/beer-spilled-on-keyboard.jpg" />
+
+Note:
+- change bloc clavier
+- plus que du qwerty
+
+
+<img src="/images/siteduzero.webp" />
+
+Note:
+- qui doit sa carrière à Matteo21 ?
+- apprend à coder pendant ma recherche de travail
+- qwerty > azerty pour le dev
+- par contre c'est chiant pour les diacritiques
+
+
+<img src="/images/assange-zuckerberg.jpg" />
+
+Note:
+- pourtant il y avait des signes...
+
+
+
+## По-русски говоришь ?
 
 
 ## Maman dactylo
