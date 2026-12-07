@@ -32,9 +32,11 @@ Note:
 
 Note:
 - qui doit sa carrière à Matteo21 ?
+- internet était encore un espace de liberté en 2008
 - apprend à coder pendant ma recherche de travail
 - qwerty > azerty pour le dev
 - par contre c'est chiant pour les diacritiques
+
 
 
 <img src="/images/assange-zuckerberg.jpg" />
@@ -46,103 +48,146 @@ Note:
 
 ## По-русски говоришь ?
 
-
-## Maman dactylo
-
-Ma mère étant secrétaire de mairie, elle savait taper à la machine sans regarder
-ses doigts ce qui m'a toujours rendu envieux. Malheureusement, on n'apprenait
-pas cela à l'école, et n'ayant pas d'ordinateur à la maison, je n'ai jamais
-vraiment pu apprendre. Mais je me suis toujours dit que je voudrais apprendre.
-
-
-
-## Premier PC
-
-Premier PC en 2005. C'est un laptop acheté en France avant de partir en
-Belgique.
-
-En 2007, un ami renverse de la bière dessus. Il faut changer le bloc clavier,
-il ne l'ont plus qu'en QWERTY
-
-En 2009, j'apprends à coder avec le site du zéro -> je me rends compte que
-QWERTY et plus opportun que AZERTY pour le développement, notamment pour la
-position des symboles.
+<img src="/images/russian-cyrillic-transparent-keyboard-stickers.jpg" width="500px" />
 
 Note:
-Le problème du QWERTY, c'est chiant pour les diacritiques. À l'époque je n'ai
-pas encore la solution
+- apprentissage du russe
+- besoin d'écrire en russe au clavier
+- alphabet différent, pas juste une histoire de layout
+- et si il n'y avait rien sur le clavier ?
+
+
+<img src="/images/cyrillic-layout-stickers.jpg" />
+
+
+<img src="/images/2-russian-keyboards.jpg" />
+
+Note:
+- parler de maman dactylo
+- frustration d'avoir à regarder son clavier
+- en collant les stickers -> serait mieux d'avoir un clavier vierge
+- En russie tous les claviers sont comme ça, obligation de jongler avec les 2
+  alphabets sur le web
 
 
 
-## По-русски говоришь ?
+## C'est quoi ton truc ?
 
-Lorsque j'apprends le russe arrive une nouvelle contrainte: un alphabet
-différent et des caractères différents.
+<img src="/images/guy_typing_typematrix.jpg" width="600px" />
 
-Il faut jongler entre les layouts de clavier et rajouter des autocollants sur
-les touches pour pouvoir écrire avec l'alphabet cyrillique
-
-- ajout d'autocollants
-- apprentissage de la gestion multi-layout sur les différents ordinateurs
-
-Le fait d'ajouter des autocollants me fait dire à l'époque qu'il serait au
-contraire bénéfique de ne rien avoir d'écrit sur les touches, afin de ne pas
-avoir à regarder son clavier quand on écrit.
+Note:
+- collègue arrive avec un TypeMatrix
+- vierge de tout écrit
+- tape vite au clavier
+- se fait l'avocat du clavier
+- m'en prete un avec une skin semi-vierge
 
 
+<img src="/images/typematrix_2030.png" />
 
-## C'est quoi ton truc ? - Le "TypeMatrix"
+Note:
+- ortholinéaire
+- barrière infranchissable au centre
+- shift larges
+- caps lock très loin
+- home / end près des touches fléchées
+- cut / copy / paste directement liés au system clipboard
+- touche de switch matériel -> dvorak ou 102
+    - change les key codes des touches
 
-En 2017, en France, un nouveau collègue arrive avec un clavier singulier, le
-"TypeMatrix", en plus entièrement vierge d'écrit sur les touches
 
-Il me vante ses mérites et me propose même de m'en prêter un.
 
-J'en profite pour faire le grand saut:
+## Dvorak layout
 
-- non seulement je vais apprendre la dactylo
-- mais je vais le faire sur un layout particulier, le Dvorak
+<img src="/images/dvorakkb.png" />
 
-Les premiers jours sont très violents pour la productivité (et pour ma tête
-aussi, ça fait mal au crâne ces conneries)
-Petit à petit je retrouve ma vélocité d'avant et je vais même jusqu'à la
-dépasser
+Note:
+- rappeler mon envie d'apprendre la dactylographie
 
-=> Je kiffe mon TypeMatrix, j'en achète même un en spare pour ma fille plus tard.
 
-### Layout
+### et les diacritiques ?
 
-Pour que ça fonctionne je n'utilise pas la conf clavier matérielle dvorak de
-typematrix, mais un layout dvorak international qui me donne les accents en
-appuyant sur altgr
+<img src="/images/dvorak-alt-intl.png" />
 
-## Et là c'est le drame
+Note:
+- on peut écrire en français et en anglais facilement
+- inconvénient: layout dvorak rend un clavier de laptop quasi inutilisable
 
-Un jour je tombe sur un poste linkedin d'une personne qui retrace son parcours
-parmi les claviers. Il part d'un TypeMatrix, puis un ergodox, puis un corne ou
-un lily58, je ne sais plus, et finalement un sofle.
 
-Je suis assez interloqué, c'est la première fois que je découvre l'existence des
-claviers "split" et ça m'interpelle car il part du TypeMatrix qui est mon
-clavier de référence à l'époque.
+### et on s'entraine...
 
-Du coup je lui pose la question: "Qu'est ce qui t'as fait bouger du TypeMatrix ?"
-Pour lui la réponse est simple: le TypeMatrix est cool, mais les clavier split
-c'est mieux pour l'ergonomie. Ça permet de ne plus avoir les épaules repliées et
-d'ouvrir son thorax ce qui est plus confortable sur le long terme.
+<img src="/images/typespeed.gif" />
 
-Et là ça fait clic dans ma tête. Je ne peux plus revenir en arrière. J'ai donc
-fait pas mal de recherches autour des claviers partagés. J'ai finalement jeté
-mon dévolu sur le Voyager
+Note:
+- s'entraine tous les jours
+- l'important c'est de ne pas faire de typo
+- taper juste > taper vite
 
-## Pourquoi le voyager:
 
-principaux avantages:
 
+## Claviers séparés
+
+<img src="/images/a-whole-new-world.gif" />
+
+Note:
+- raconter l'anecdote du poste linkedin
+
+
+<img src="/images/ergodox.webp" />
+
+
+<img src="/images/lily58.jpg" />
+
+
+<img src="/images/ferris_sweep.webp" />
+
+
+
+## D'accord mais lequel ?
+
+<img src="/images/too-much-choices.jpg" />
+
+
+### choisir c'est renoncer
+
+- keycaps "low profile"
 - produit fini, pas besoin de le monter soi-même
-- compact, plus adapté à l'alternance bureau/télétravail
-- les switch interchangeables
+- compact, plus adapté à l'alternance bureau-télétravail
+- switches interchangeables
+
+Note:
 - le fabriquant propose une suite logicielle pour configurer facilement son clavier
 - moins de touches que le ergodox ou le moonlander, mais assez de touches pour
   ne pas perdre la ligne des chiffres
-- consensus sur le net que c'est un des meilleurs claviers sur le marché
+- très bonnes reviews
+
+
+<img src="/images/zsa-voyager.png" />
+
+[https://www.zsa.io/voyager/buy](https://www.zsa.io/voyager/buy)
+
+
+
+## Configuration du firmware
+
+<img src="/images/oryx.png" width="600px" />
+
+[configuration facile](https://configure.zsa.io/voyager/layouts/VRPj7/zLxb0M/0)
+
+Note:
+- différentes actions de touche
+- homerow mods
+- différents calques
+- choix de rester en qwerty-altgr-intl pour le layout
+- mais avoir une disposition dvorak pour le clavier
+
+
+
+## Conclusion
+
+- il y en a pour tous les goûts
+- investir sur ses outils de travail
+- ergonomie = santé
+
+
+### Et puis c'est fun!
